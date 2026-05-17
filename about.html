@@ -1,0 +1,129 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tentang Zulham Ariyandi - Graphic Designer & Data Analyst">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <title>About - Zulham Ariyandi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="about.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo" data-aos="zoom-in" data-aos-duration="1000">
+                <span>Zulham Ariyandi</span>
+            </div>
+            <div class="links">
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100"><a
+                        href="index.html">Home</a>
+                </div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200"><a href="about.html"
+                        class="active-link">About</a>
+                </div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300"><a
+                        href="skills.html">Skills</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400"><a
+                        href="pendidikan.html">Education</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400"><a
+                        href="pengalaman.html">Experience</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500"><a
+                        href="projects.html">Projects</a>
+                </div>
+                <div class="link contact-btn" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600"><a
+                        href="contact.html">Contact Us</a></div>
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+        </div>
+        <div class="dropdown">
+            <div class="links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="skills.html">Skills</a>
+                <a href="pendidikan.html">Education</a>
+                <a href="pengalaman.html">Experience</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact Us</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main class="about-page">
+        <!-- Hero About -->
+        <section class="about-hero">
+            <div class="about-hero-image" data-aos="fade-right" data-aos-duration="1200">
+                <div class="about-img-wrapper">
+                    <img src="about.png" alt="Foto Zulham Ariyandi">
+                    <div class="about-img-ring"></div>
+                    <div class="about-img-ring ring-2"></div>
+                </div>
+                <!-- Floating info card -->
+                <div class="about-float-card" data-aos="zoom-in" data-aos-delay="800" data-aos-duration="1000">
+                    <i class="fa-solid fa-briefcase"></i>
+                    <span>Fresh Graduate</span>
+                </div>
+            </div>
+
+            <div class="about-hero-content" data-aos="fade-left" data-aos-duration="1200" data-aos-delay="200">
+                <p class="about-tag" data-aos="fade-up" data-aos-duration="800" data-aos-delay="400"></p>
+                <h1 data-aos="fade-up" data-aos-duration="900" data-aos-delay="500">Saya <span>Zulham
+                        Ariyandi, S.Kom</span><br>
+                </h1>
+                <p class="about-desc" data-aos="fade-up" data-aos-duration="900" data-aos-delay="650">
+                    Saya adalah lulusan baru (Fresh Graduate) program studi Teknik Informatika dari Universitas
+                    Malikussaleh dengan IPK 3.71/4.00. Saya memiliki minat yang besar dalam dunia teknologi, desain
+                    visual, dan pengolahan
+                    data. Selama masa studi, saya terlatih untuk berpikir kritis dan sistematis dalam menghadapi
+                    berbagai tantangan teknis.
+                </p>
+                <p class="about-desc" data-aos="fade-up" data-aos-duration="900" data-aos-delay="750">
+                    Selain pemahaman teknis, saya memiliki kemampuan komunikasi yang baik dan keterampilan <i>problem
+                        solving</i> yang kuat. Saya selalu antusias untuk belajar hal-hal baru, mudah beradaptasi, dan
+                    senang berkolaborasi dalam tim untuk memberikan solusi yang kreatif, efisien, dan berdampak positif.
+                </p>
+
+                <!-- Info Grid -->
+                <div class="about-info-grid" data-aos="fade-up" data-aos-duration="900" data-aos-delay="850">
+                    <div class="info-item">
+                        <span class="info-label">Nama</span>
+                        <span class="info-value">Zulham Ariyandi</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Keahlian</span>
+                        <span class="info-value">Graphic Design, Basic Data Analysis, Front-end Developer</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Bahasa</span>
+                        <span class="info-value">Indonesia, Inggris</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+
+    </main>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({ offset: 0 });
+    </script>
+    <script>
+        function hamburg() {
+            const navbar = document.querySelector(".dropdown")
+            navbar.style.transform = "translateY(0px)"
+        }
+        function cancel() {
+            const navbar = document.querySelector(".dropdown")
+            navbar.style.transform = "translateY(-500px)"
+        }
+    </script>
+</body>
+
+</html>

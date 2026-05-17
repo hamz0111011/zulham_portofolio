@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Hubungi Zulham Ariyandi - Graphic Designer & Data Analyst Fresh Graduate Teknik Informatika">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <title>Contact - Zulham Ariyandi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo" data-aos="zoom-in" data-aos-duration="1000">
+                <span>Zulham Ariyandi</span>
+            </div>
+            <div class="links">
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">
+                    <a href="index.html">Home</a>
+                </div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+                    <a href="about.html">About</a>
+                </div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300">
+                    <a href="skills.html">Skills</a>
+                </div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+                    <a href="pendidikan.html">Education</a>
+                </div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500">
+                    <a href="pengalaman.html">Experience</a>
+                </div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="550">
+                    <a href="projects.html">Projects</a>
+                </div>
+                <div class="link contact-btn" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600">
+                    <a href="contact.html" class="active-link">Contact Us</a>
+                </div>
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+        </div>
+        <div class="dropdown">
+            <div class="links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="skills.html">Skills</a>
+                <a href="pendidikan.html">Education</a>
+                <a href="pengalaman.html">Experience</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact Us</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main class="contact-page">
+
+        <!-- Page Header -->
+        <div class="contact-header" data-aos="fade-down" data-aos-duration="900">
+            <p class="contact-tag">— Terima Kasih —</p>
+            <h1>Hubungi <span>Saya</span></h1>
+            <p class="contact-subtitle">Saya terbuka untuk peluang kerja, maupun untuk kolaborasi.
+                Silakan hubungi melalui salah satu platform di bawah ini!</p>
+        </div>
+
+        <!-- Contact Cards Grid -->
+        <section class="contact-grid-section">
+
+            <!-- WhatsApp -->
+            <a href="https://wa.me/6285261031826" target="_blank" rel="noopener noreferrer"
+                class="contact-card contact-card--whatsapp" data-aos="fade-up" data-aos-duration="800"
+                data-aos-delay="100">
+                <div class="contact-card__icon-wrap">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </div>
+                <div class="contact-card__body">
+                    <h3>WhatsApp</h3>
+                    <p>+62 815-3413-7376</p>
+                    <span class="contact-card__cta">Mulai Chat <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+                <div class="contact-card__bg"></div>
+            </a>
+
+            <!-- Email -->
+            <a href="mailto:zulhamariyandi09@gmail.com" target="_blank" rel="noopener noreferrer"
+                class="contact-card contact-card--email" data-aos="fade-up" data-aos-duration="800"
+                data-aos-delay="200">
+                <div class="contact-card__icon-wrap">
+                    <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div class="contact-card__body">
+                    <h3>Email</h3>
+                    <p>zulhamariyandi2002@gmail.com</p>
+                    <span class="contact-card__cta">Kirim Email <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+                <div class="contact-card__bg"></div>
+            </a>
+
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/in/zulham-ariyandi-39a196298/" target="_blank" rel="noopener noreferrer"
+                class="contact-card contact-card--linkedin" data-aos="fade-up" data-aos-duration="800"
+                data-aos-delay="300">
+                <div class="contact-card__icon-wrap">
+                    <i class="fa-brands fa-linkedin-in"></i>
+                </div>
+                <div class="contact-card__body">
+                    <h3>LinkedIn</h3>
+                    <p>Zulham Ariyandi</p>
+                    <span class="contact-card__cta">Lihat Profil <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+                <div class="contact-card__bg"></div>
+            </a>
+
+            <!-- GitHub -->
+            <a href="https://github.com/hamz0111011" target="_blank" rel="noopener noreferrer"
+                class="contact-card contact-card--github" data-aos="fade-up" data-aos-duration="800"
+                data-aos-delay="400">
+                <div class="contact-card__icon-wrap">
+                    <i class="fa-brands fa-github"></i>
+                </div>
+                <div class="contact-card__body">
+                    <h3>GitHub</h3>
+                    <p>hamz0111011</p>
+                    <span class="contact-card__cta">Lihat Repository <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+                <div class="contact-card__bg"></div>
+            </a>
+
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/zulhm_ari/" target="_blank" rel="noopener noreferrer"
+                class="contact-card contact-card--instagram" data-aos="fade-up" data-aos-duration="800"
+                data-aos-delay="500">
+                <div class="contact-card__icon-wrap">
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+                <div class="contact-card__body">
+                    <h3>Instagram</h3>
+                    <p>@zulhm_ari</p>
+                    <span class="contact-card__cta">Kunjungi Profil <i class="fa-solid fa-arrow-right"></i></span>
+                </div>
+                <div class="contact-card__bg"></div>
+            </a>
+
+        </section>
+
+        <!-- Footer quote -->
+        <div class="contact-footer-quote" data-aos="fade-up" data-aos-duration="900" data-aos-delay="600">
+            <i class="fa-solid fa-quote-left"></i>
+            <p>Setiap koneksi yang terjalin adalah awal dari sebuah kolaborasi yang luar biasa.</p>
+            <i class="fa-solid fa-quote-right"></i>
+        </div>
+
+    </main>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({ offset: 0 });
+    </script>
+    <script>
+        function hamburg() {
+            const navbar = document.querySelector(".dropdown")
+            navbar.style.transform = "translateY(0px)"
+        }
+        function cancel() {
+            const navbar = document.querySelector(".dropdown")
+            navbar.style.transform = "translateY(-500px)"
+        }
+    </script>
+</body>
+
+</html>

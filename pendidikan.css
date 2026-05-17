@@ -1,0 +1,497 @@
+/* =============================
+   PENDIDIKAN PAGE - pendidikan.css
+   ============================= */
+
+body:has(.edu-page) {
+    overflow: auto;
+    height: auto;
+    min-height: 100vh;
+}
+
+.edu-page {
+    width: 100%;
+    padding: 0 0 4rem;
+}
+
+/* ========================
+   PAGE HEADER
+   ======================== */
+.edu-page-header {
+    text-align: center;
+    padding: 3rem 1rem 1.5rem;
+}
+
+.edu-page-tag {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #1b4965;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 0.5rem;
+}
+
+.edu-page-header h1 {
+    font-size: clamp(1.8rem, 3vw + 1rem, 3rem);
+    font-weight: 700;
+    color: #132440;
+}
+
+.edu-page-header h1 span {
+    color: #1b4965;
+    text-shadow: 0 0 15px rgba(98, 182, 203, 0.6);
+}
+
+/* ========================
+   MAIN SECTION
+   ======================== */
+.edu-section {
+    position: relative;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1rem 2rem 3rem;
+}
+
+/* Vertical timeline line */
+.timeline-line {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background: linear-gradient(to bottom, transparent, #1b4965 20%, #62b6cb 80%, transparent);
+    border-radius: 2px;
+    z-index: 0;
+}
+
+/* ========================
+   EDU CARD
+   ======================== */
+.edu-card {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: 0 2.5rem;
+    align-items: start;
+    position: relative;
+    z-index: 1;
+    padding-top: 2rem;
+}
+
+/* Timeline dot (center column) */
+.timeline-dot {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 2.5rem;
+}
+
+.dot-inner {
+    width: 20px;
+    height: 20px;
+    background: #1b4965;
+    border: 4px solid #62b6cb;
+    border-radius: 50%;
+    box-shadow: 0 0 15px rgba(98, 182, 203, 0.6);
+    animation: pulseDot 2s ease-in-out infinite;
+}
+
+@keyframes pulseDot {
+
+    0%,
+    100% {
+        box-shadow: 0 0 15px rgba(98, 182, 203, 0.6);
+    }
+
+    50% {
+        box-shadow: 0 0 30px rgba(98, 182, 203, 1);
+    }
+}
+
+/* ========================
+   PHOTO SIDE (left)
+   ======================== */
+.edu-photo-side {
+    position: relative;
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    padding-top: 1rem;
+}
+
+.edu-photo-wrapper {
+    position: relative;
+    width: 450px;
+    height: 360px;
+    border-radius: 24px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(27, 73, 101, 0.35);
+    border: 3px solid rgba(98, 182, 203, 0.4);
+    background: rgba(27, 73, 101, 0.08);
+}
+
+.edu-photo-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+    transition: transform 0.5s ease;
+}
+
+.edu-photo-wrapper:hover img {
+    transform: scale(1.04);
+}
+
+/* Glow effect behind photo */
+.edu-photo-glow {
+    position: absolute;
+    inset: 0;
+    border-radius: 24px;
+    background: linear-gradient(135deg, rgba(98, 182, 203, 0.15), transparent);
+    pointer-events: none;
+}
+
+/* Fallback when no photo */
+.edu-photo-wrapper.no-photo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, rgba(27, 73, 101, 0.15), rgba(98, 182, 203, 0.1));
+}
+
+.edu-photo-wrapper.no-photo::after {
+    content: "\f007";
+    font-family: "Font Awesome 6 Free";
+    font-weight: 900;
+    font-size: 6rem;
+    color: rgba(27, 73, 101, 0.3);
+}
+
+/* Badge (year) */
+.edu-badge {
+    position: absolute;
+    bottom: -12px;
+    left: 15px;
+    background: #1b4965;
+    color: white;
+    border-radius: 12px;
+    padding: 10px 18px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+    font-size: 1rem;
+    box-shadow: 0 8px 25px rgba(27, 73, 101, 0.4);
+    border: 2px solid rgba(98, 182, 203, 0.5);
+}
+
+.edu-badge i {
+    font-size: 1.1rem;
+    color: #62b6cb;
+}
+
+/* ========================
+   DETAILS SIDE (right)
+   ======================== */
+.edu-details {
+    padding-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.4rem;
+}
+
+/* University name + logo */
+.edu-university {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(27, 73, 101, 0.15);
+    border-radius: 16px;
+    padding: 1rem 1.2rem;
+    box-shadow: 0 4px 20px rgba(27, 73, 101, 0.1);
+}
+
+.edu-logo-wrapper {
+    width: 70px;
+    height: 70px;
+    flex-shrink: 0;
+    position: relative;
+}
+
+.edu-logo-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.edu-logo-fallback {
+    display: none;
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, #1b4965, #62b6cb);
+    border-radius: 14px;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.edu-logo-fallback i {
+    font-size: 2rem;
+    color: white;
+}
+
+.edu-univ-text h2 {
+    font-size: clamp(0.95rem, 1.5vw + 0.5rem, 1.3rem);
+    font-weight: 700;
+    color: #132440;
+    margin-bottom: 4px;
+}
+
+.edu-location {
+    font-size: 0.82rem;
+    color: #1b4965;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Divider */
+.edu-divider {
+    height: 2px;
+    background: linear-gradient(to right, #1b4965, #62b6cb, transparent);
+    border-radius: 2px;
+}
+
+/* Info cards */
+.edu-info-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.8rem;
+}
+
+.edu-info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.7rem;
+    background: rgba(255, 255, 255, 0.4);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(27, 73, 101, 0.12);
+    border-radius: 12px;
+    padding: 0.8rem 1rem;
+    transition: all 0.3s ease;
+}
+
+.edu-info-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(27, 73, 101, 0.15);
+    border-color: rgba(27, 73, 101, 0.3);
+}
+
+.edu-info-item>i {
+    font-size: 1.1rem;
+    color: #1b4965;
+    margin-top: 3px;
+    flex-shrink: 0;
+}
+
+.edu-info-label {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: #1b4965;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    margin-bottom: 3px;
+}
+
+.edu-info-value {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #132440;
+}
+
+.edu-info-value.highlight {
+    color: #1b4965;
+    font-weight: 700;
+    background: linear-gradient(135deg, #1b4965, #62b6cb);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/* GPA progress bar */
+.edu-gpa-bar-section {
+    background: rgba(255, 255, 255, 0.45);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(27, 73, 101, 0.15);
+    border-radius: 14px;
+    padding: 1rem 1.2rem;
+}
+
+.edu-gpa-bar-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.6rem;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #132440;
+}
+
+.edu-gpa-number {
+    color: #1b4965;
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.edu-gpa-track {
+    width: 100%;
+    height: 10px;
+    background: rgba(27, 73, 101, 0.12);
+    border-radius: 99px;
+    overflow: hidden;
+}
+
+.edu-gpa-fill {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(to right, #1b4965, #62b6cb);
+    border-radius: 99px;
+    animation: fillGpa 1.8s ease-out 0.5s forwards;
+}
+
+@keyframes fillGpa {
+    to {
+        width: 92.75%;
+    }
+}
+
+.edu-gpa-caption {
+    font-size: 0.72rem;
+    color: #1b4965;
+    margin-top: 0.4rem;
+    text-align: right;
+    font-weight: 500;
+}
+
+/* Tags */
+.edu-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.edu-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 6px 14px;
+    background: rgba(27, 73, 101, 0.1);
+    border: 1px solid rgba(27, 73, 101, 0.2);
+    border-radius: 99px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #1b4965;
+    transition: all 0.2s ease;
+}
+
+.edu-tag:hover {
+    background: #1b4965;
+    color: white;
+    border-color: #1b4965;
+}
+
+.edu-tag i {
+    font-size: 0.75rem;
+}
+
+/* Image note */
+.edu-image-note {
+    text-align: center;
+    font-size: 0.85rem;
+    color: #1b4965;
+    padding: 1rem 2rem;
+    background: rgba(255, 255, 255, 0.4);
+    border: 1px solid rgba(27, 73, 101, 0.2);
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 0 auto 2rem;
+}
+
+/* ========================
+   RESPONSIVE
+   ======================== */
+@media (max-width: 900px) {
+    .edu-card {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        gap: 2rem 0;
+    }
+
+    .timeline-line {
+        left: 24px;
+        transform: none;
+    }
+
+    .timeline-dot {
+        display: none;
+    }
+
+    .edu-photo-side {
+        justify-content: center;
+        padding-top: 2rem;
+    }
+
+    .edu-photo-wrapper {
+        width: 240px;
+        height: 300px;
+    }
+
+    .edu-badge {
+        left: auto;
+        right: 10px;
+        bottom: -12px;
+    }
+
+    .edu-details {
+        padding-top: 1.5rem;
+    }
+
+    .edu-info-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .edu-section {
+        padding: 1rem 1rem 3rem;
+    }
+
+    .edu-photo-wrapper {
+        width: 200px;
+        height: 250px;
+    }
+
+    .edu-university {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .edu-location {
+        justify-content: center;
+    }
+
+    .edu-tags {
+        justify-content: center;
+    }
+
+    .edu-page-header {
+        padding-top: 5rem;
+    }
+}

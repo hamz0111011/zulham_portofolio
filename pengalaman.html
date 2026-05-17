@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pengalaman Organisasi & Studi Independen Zulham Ariyandi">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <title>Pengalaman - Zulham Ariyandi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="pengalaman.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo" data-aos="zoom-in" data-aos-duration="1000">
+                <span>Zulham Ariyandi</span>
+            </div>
+            <div class="links">
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">
+                    <a href="index.html">Home</a>
+                </div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+                    <a href="about.html">About</a>
+                </div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300">
+                    <a href="skills.html">Skills</a>
+                </div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+                    <a href="pendidikan.html">Education</a>
+                </div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="450">
+                    <a href="pengalaman.html" class="active-link">Experience</a>
+                </div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500">
+                    <a href="projects.html">Projects</a>
+                </div>
+                <div class="link contact-btn" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600">
+                    <a href="contact.html">Contact Us</a>
+                </div>
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+        </div>
+        <div class="dropdown">
+            <div class="links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="skills.html">Skills</a>
+                <a href="pendidikan.html">Education</a>
+                <a href="pengalaman.html">Experience</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact Us</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main class="pengalaman-page">
+
+        <!-- Page Header -->
+        <div class="pengalaman-page-header" data-aos="fade-down" data-aos-duration="900">
+            <p class="pengalaman-page-tag">Perjalanan Saya</p>
+            <h1>Pengalaman & <span>Sertifikat</span></h1>
+            <p class="pengalaman-subtitle">Kumpulan pengalaman organisasi, program studi independen, dan sertifikasi
+                yang telah saya tempuh selama masa perkuliahan.</p>
+        </div>
+
+        <!-- Tab Navigation -->
+        <div class="tab-nav" data-aos="fade-up" data-aos-duration="700" data-aos-delay="100">
+            <button class="tab-btn active" onclick="switchTab('pengalaman', this)">
+                <i class="fa-solid fa-briefcase"></i> Pengalaman
+            </button>
+            <button class="tab-btn" onclick="switchTab('sertifikat', this)">
+                <i class="fa-solid fa-certificate"></i> Sertifikat
+            </button>
+        </div>
+
+        <!-- ===== TAB 1: PENGALAMAN ===== -->
+        <div class="tab-content active" id="tab-pengalaman">
+            <div class="experience-list">
+
+                <!-- HIMATIF -->
+                <div class="experience-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100">
+                    <div class="exp-header">
+                        <div class="exp-icon org">
+                            <i class="fa-solid fa-trophy"></i>
+                        </div>
+                        <div class="exp-header-text">
+                            <p class="exp-org">Organisasi Kemahasiswaan</p>
+                            <h2>Ketua Divisi Olahraga — HIMATIF Unimal</h2>
+                            <div class="exp-meta-row">
+                                <span class="exp-meta-item">
+                                    <i class="fa-solid fa-calendar"></i> 2023 – 2024
+                                </span>
+                                <span class="exp-meta-item">
+                                    <i class="fa-solid fa-location-dot"></i> Universitas Malikussaleh
+                                </span>
+                                <span class="exp-meta-item">
+                                    <i class="fa-solid fa-clock"></i> 1 Tahun
+                                </span>
+                            </div>
+                        </div>
+                        <span class="exp-badge org">Organisasi</span>
+                    </div>
+                    <div class="exp-body">
+                        <p class="exp-desc">
+                            Menjabat sebagai Ketua Divisi Olahraga di Himpunan Mahasiswa Teknik Informatika (HIMATIF)
+                            Universitas Malikussaleh. Bertanggung jawab dalam merencanakan, mengorganisir, dan
+                            melaksanakan program kerja bidang olahraga untuk seluruh anggota himpunan, termasuk turnamen
+                            internal, kegiatan kebugaran, dan partisipasi dalam event olahraga kampus.
+                        </p>
+                        <div class="exp-highlights">
+                            <h4><i class="fa-solid fa-star"></i> Kontribusi & Kegiatan</h4>
+                            <ul>
+                                <li><i class="fa-solid fa-check"></i> Memimpin dan mengelola seluruh program kerja
+                                    Divisi Olahraga HIMATIF</li>
+                                <li><i class="fa-solid fa-check"></i> Mengorganisir turnamen dan kompetisi olahraga
+                                    antar mahasiswa Teknik Informatika</li>
+                                <li><i class="fa-solid fa-check"></i> Mengkoordinasikan tim dalam mengikuti event
+                                    olahraga tingkat fakultas dan universitas</li>
+                                <li><i class="fa-solid fa-check"></i> Berkolaborasi dengan divisi lain dalam
+                                    menyukseskan agenda tahunan HIMATIF</li>
+                                <li><i class="fa-solid fa-check"></i> Membangun semangat kebersamaan dan sportivitas di
+                                    lingkungan himpunan</li>
+                            </ul>
+                        </div>
+                        <div class="exp-gallery">
+                            <h4><i class="fa-solid fa-images"></i> Dokumentasi Kegiatan</h4>
+                            <div class="gallery-grid" id="gallery-himatif">
+                                <img src="himatif/WhatsApp Image 2026-05-17 at 16.25.22.jpeg" alt="Kegiatan HIMATIF 1"
+                                    onclick="openLightbox(this.src)" onerror="this.style.display='none'">
+                                <img src="himatif/WhatsApp Image 2026-05-17 at 16.27.03.jpeg" alt="Kegiatan HIMATIF 2"
+                                    onclick="openLightbox(this.src)" onerror="this.style.display='none'">
+                                <img src="himatif/WhatsApp Image 2026-05-17 at 16.31.54.jpeg" alt="Kegiatan HIMATIF 3"
+                                    onclick="openLightbox(this.src)" onerror="this.style.display='none'">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Studi Independen Web Development -->
+                <div class="experience-card" data-aos="fade-up" data-aos-duration="800" data-aos-delay="200">
+                    <div class="exp-header">
+                        <div class="exp-icon studi">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <div class="exp-header-text">
+                            <p class="exp-org">Program Studi Independen Bersertifikat</p>
+                            <h2>Web Development — Infinite Learning × Kemendikbud</h2>
+                            <div class="exp-meta-row">
+                                <span class="exp-meta-item">
+                                    <i class="fa-solid fa-calendar"></i> Agustus – Desember 2023
+                                </span>
+                                <span class="exp-meta-item">
+                                    <i class="fa-solid fa-location-dot"></i> Infinite Learning Indonesia
+                                </span>
+                                <span class="exp-meta-item">
+                                    <i class="fa-solid fa-clock"></i> 5 Bulan
+                                </span>
+                            </div>
+                        </div>
+                        <span class="exp-badge studi">Studi Independen</span>
+                    </div>
+                    <div class="exp-body">
+                        <p class="exp-desc">
+                            Mengikuti program Studi Independen Bersertifikat (SIB) Kampus Merdeka batch 5 bidang Web
+                            Development di Infinite Learning Indonesia. Program intensif selama 5 bulan mencakup
+                            pembelajaran full-stack web development mulai dari front-end hingga back-end, dengan
+                            mengerjakan proyek nyata secara tim (Micro, Massive, dan Macro Project).
+                        </p>
+                        <div class="exp-highlights">
+                            <h4><i class="fa-solid fa-star"></i> Capaian & Kegiatan</h4>
+                            <ul>
+                                <li><i class="fa-solid fa-check"></i> Menyelesaikan Micro Project: Desain UI/UX Panti
+                                    Peduli menggunakan Figma</li>
+                                <li><i class="fa-solid fa-check"></i> Menyelesaikan Massive Project: Platform Internview
+                                    (pendaftaran magang berbasis AI)</li>
+                                <li><i class="fa-solid fa-check"></i> Menyelesaikan Macro Project: GDSC Learning
+                                    Platform (e-learning penuh)</li>
+                                <li><i class="fa-solid fa-check"></i> Mempelajari ReactJS, ExpressJS, Tailwind CSS, dan
+                                    MySQL secara intensif</li>
+                                <li><i class="fa-solid fa-check"></i> Berkolaborasi dalam tim 6 orang menggunakan
+                                    metodologi Agile/Scrum</li>
+                                <li><i class="fa-solid fa-check"></i> Mendapat pengalaman pitching dan presentasi produk
+                                    di hadapan mentor industri</li>
+                            </ul>
+                        </div>
+                        <div class="exp-gallery">
+                            <h4><i class="fa-solid fa-images"></i> Dokumentasi Kegiatan</h4>
+                            <div class="gallery-grid">
+                                <img src="sib/Screenshot 2023-08-25 085728.jpg" alt="Studi Independen - Agustus 2023"
+                                    onclick="openLightbox(this.src)" onerror="this.style.display='none'">
+                                <img src="sib/Screenshot 2023-09-11 093520.jpg" alt="Studi Independen - September 2023"
+                                    onclick="openLightbox(this.src)" onerror="this.style.display='none'">
+                                <img src="sib/Screenshot 2023-11-24 100500.jpg" alt="Studi Independen - November 2023"
+                                    onclick="openLightbox(this.src)" onerror="this.style.display='none'">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- ===== TAB 2: SERTIFIKAT ===== -->
+        <div class="tab-content" id="tab-sertifikat">
+            <div class="cert-grid">
+
+                <!-- Sertifikat 1: Infinite Learning -->
+                <div class="cert-card" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="50">
+                    <div class="cert-img-wrap">
+                        <img src="sertifikat/infinite.jpg" alt="Sertifikat Infinite Learning">
+                    </div>
+                    <div class="cert-info">
+                        <p class="cert-issuer">Infinite Learning</p>
+                        <h3>Sertifikat Webinar Sysadmin Infinite Learning</h3>
+                        <div class="cert-footer">
+                            <span class="cert-year"><i class="fa-solid fa-calendar"></i> 2024</span>
+                            <a href="sertifikat/infinite.jpg" target="_blank" class="cert-view-btn">
+                                <i class="fa-solid fa-eye"></i> Lihat
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sertifikat 2: ISC -->
+                <div class="cert-card" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="100">
+                    <div class="cert-img-wrap">
+                        <img src="sertifikat/isc.png" alt="Sertifikat ISC">
+                    </div>
+                    <div class="cert-info">
+                        <p class="cert-issuer">Himatif</p>
+                        <h3>Sertifikat Informatic Study Camp</h3>
+                        <div class="cert-footer">
+                            <span class="cert-year"><i class="fa-solid fa-calendar"></i> 2022</span>
+                            <a href="sertifikat/isc.png" target="_blank" class="cert-view-btn">
+                                <i class="fa-solid fa-eye"></i> Lihat
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sertifikat 3: Stupen -->
+                <div class="cert-card" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="150">
+                    <div class="cert-img-wrap">
+                        <img src="sertifikat/stupen.jpg" alt="Sertifikat Studi Penuh">
+                    </div>
+                    <div class="cert-info">
+                        <p class="cert-issuer">Kampus Merdeka — Kemendikbud</p>
+                        <h3>Studi Independen Bersertifikat Batch 5</h3>
+                        <div class="cert-footer">
+                            <span class="cert-year"><i class="fa-solid fa-calendar"></i> 2024</span>
+                            <a href="sertifikat/stupen.jpg" target="_blank" class="cert-view-btn">
+                                <i class="fa-solid fa-eye"></i> Lihat
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sertifikat 7: Webinar -->
+                <div class="cert-card" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="350">
+                    <div class="cert-img-wrap">
+                        <img src="sertifikat/webinar.png" alt="Sertifikat Webinar">
+                    </div>
+                    <div class="cert-info">
+                        <p class="cert-issuer">Himatif</p>
+                        <h3>Sertifikat Webinar Nasional Informatics Technology</h3>
+                        <div class="cert-footer">
+                            <span class="cert-year"><i class="fa-solid fa-calendar"></i> 2024</span>
+                            <a href="sertifikat/webinar.png" target="_blank" class="cert-view-btn">
+                                <i class="fa-solid fa-eye"></i> Lihat
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Lightbox untuk foto -->
+    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+        <span class="lightbox-close" onclick="closeLightbox()"><i class="fa-solid fa-xmark"></i></span>
+        <img id="lightbox-img" src="" alt="Preview">
+    </div>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({ offset: 0 });
+
+        function hamburg() {
+            document.querySelector(".dropdown").style.transform = "translateY(0px)";
+        }
+        function cancel() {
+            document.querySelector(".dropdown").style.transform = "translateY(-500px)";
+        }
+
+        // Tab switching
+        function switchTab(tabId, btn) {
+            document.querySelectorAll('.tab-content').forEach(t => t.classList.remove('active'));
+            document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+            document.getElementById('tab-' + tabId).classList.add('active');
+            btn.classList.add('active');
+        }
+
+        // Lightbox
+        function openLightbox(src) {
+            document.getElementById('lightbox-img').src = src;
+            document.getElementById('lightbox').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+    </script>
+</body>
+
+</html>

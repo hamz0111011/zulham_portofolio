@@ -1,0 +1,204 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Riwayat Pendidikan Zulham Ariyandi - S1 Teknik Informatika Universitas Malikussaleh">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <title>Pendidikan - Zulham Ariyandi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="pendidikan.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head>
+
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo" data-aos="zoom-in" data-aos-duration="1000">
+                <span>Zulham Ariyandi</span>
+            </div>
+            <div class="links">
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">
+                    <a href="index.html">Home</a>
+                </div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+                    <a href="about.html">About</a>
+                </div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300">
+                    <a href="skills.html">Skills</a>
+                </div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+                    <a href="pendidikan.html" class="active-link">Education</a>
+                </div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500">
+                    <a href="pengalaman.html">Experience</a>
+                </div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="550">
+                    <a href="projects.html">Projects</a>
+                </div>
+                <div class="link contact-btn" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="600">
+                    <a href="contact.html">Contact Us</a>
+                </div>
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+        </div>
+        <div class="dropdown">
+            <div class="links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="skills.html">Skills</a>
+                <a href="pendidikan.html">Education</a>
+                <a href="pengalaman.html">Experience</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact Us</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+            </div>
+        </div>
+    </nav>
+
+    <main class="edu-page">
+
+        <!-- Page Header -->
+        <div class="edu-page-header" data-aos="fade-down" data-aos-duration="900">
+            <p class="edu-page-tag">— Riwayat Akademik</p>
+            <h1>Pendidikan <span>Saya</span></h1>
+        </div>
+
+        <!-- Main Education Card -->
+        <section class="edu-section">
+
+            <!-- Timeline line -->
+            <div class="timeline-line" data-aos="fade-up" data-aos-duration="800" data-aos-delay="100"></div>
+
+            <div class="edu-card" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+
+                <!-- Left: Graduation Photo -->
+                <div class="edu-photo-side">
+                    <div class="edu-photo-wrapper">
+                        <img src="pendidikan.jpeg" alt="Foto Wisuda Zulham Ariyandi" id="edu-grad-photo">
+                        <div class="edu-photo-glow"></div>
+                    </div>
+                    <!-- Badge -->
+
+                </div>
+
+                <!-- Center: Timeline dot -->
+                <div class="timeline-dot">
+                    <div class="dot-inner"></div>
+                </div>
+
+                <!-- Right: Education Details -->
+                <div class="edu-details">
+
+                    <!-- University Logo & Name -->
+                    <div class="edu-university" data-aos="fade-left" data-aos-duration="900" data-aos-delay="300">
+                        <div class="edu-logo-wrapper">
+                            <img src="unimal.png" alt="Logo Universitas Malikussaleh" id="edu-logo">
+                            <div class="edu-logo-fallback" id="edu-logo-fallback">
+                                <i class="fa-solid fa-university"></i>
+                            </div>
+                        </div>
+                        <div class="edu-univ-text">
+                            <h2>Universitas Malikussaleh</h2>
+                            <p class="edu-location"><i class="fa-solid fa-location-dot"></i> Aceh Utara, Indonesia</p>
+                        </div>
+                    </div>
+
+                    <!-- Divider -->
+                    <div class="edu-divider" data-aos="fade-left" data-aos-duration="800" data-aos-delay="400"></div>
+
+                    <!-- Degree Info -->
+                    <div class="edu-info-cards" data-aos="fade-left" data-aos-duration="900" data-aos-delay="450">
+                        <div class="edu-info-item">
+                            <i class="fa-solid fa-book-open"></i>
+                            <div>
+                                <span class="edu-info-label">Program Studi</span>
+                                <span class="edu-info-value">S1 Teknik Informatika</span>
+                            </div>
+                        </div>
+                        <div class="edu-info-item">
+                            <i class="fa-solid fa-star"></i>
+                            <div>
+                                <span class="edu-info-label">Indeks Prestasi Kumulatif</span>
+                                <span class="edu-info-value">3.71 / 4.00</span>
+                            </div>
+                        </div>
+                        <div class="edu-info-item">
+                            <i class="fa-solid fa-award"></i>
+                            <div>
+                                <span class="edu-info-label">Predikat</span>
+                                <span class="edu-info-value highlight">Dengan Pujian (Cumlaude)</span>
+                            </div>
+                        </div>
+                        <div class="edu-info-item">
+                            <i class="fa-solid fa-calendar-days"></i>
+                            <div>
+                                <span class="edu-info-label">Tahun Studi</span>
+                                <span class="edu-info-value">2021 – 2025</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- GPA Bar -->
+                    <div class="edu-gpa-bar-section" data-aos="fade-left" data-aos-duration="900" data-aos-delay="550">
+                        <div class="edu-gpa-bar-header">
+                            <span>IPK</span>
+                            <span class="edu-gpa-number">3.71 / 4.00</span>
+                        </div>
+                        <div class="edu-gpa-track">
+                            <div class="edu-gpa-fill"></div>
+                        </div>
+                        <p class="edu-gpa-caption">Persentil 92.75%</p>
+                    </div>
+
+                    <!-- Tags -->
+
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Note untuk pengguna bila gambar belum ada -->
+        <p class="edu-image-note" id="img-note" style="display:none">
+            <i class="fa-solid fa-circle-info"></i>
+            Letakkan file <strong>foto-wisuda.png</strong> dan <strong>logo-unimal.png</strong> di folder yang sama
+            dengan file ini.
+        </p>
+
+    </main>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({ offset: 0 });
+    </script>
+    <script>
+        function hamburg() {
+            const navbar = document.querySelector(".dropdown")
+            navbar.style.transform = "translateY(0px)"
+        }
+        function cancel() {
+            const navbar = document.querySelector(".dropdown")
+            navbar.style.transform = "translateY(-500px)"
+        }
+
+        // Fallback jika logo atau foto tidak ditemukan
+        const logo = document.getElementById('edu-logo');
+        const fallback = document.getElementById('edu-logo-fallback');
+        logo.onerror = function () {
+            logo.style.display = 'none';
+            fallback.style.display = 'flex';
+        };
+
+        const gradPhoto = document.getElementById('edu-grad-photo');
+        gradPhoto.onerror = function () {
+            // Ganti dengan placeholder silhouette bila foto tidak ada
+            this.src = '';
+            this.parentElement.classList.add('no-photo');
+            document.getElementById('img-note').style.display = 'block';
+        };
+    </script>
+</body>
+
+</html>
